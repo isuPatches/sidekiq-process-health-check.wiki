@@ -5,6 +5,7 @@ Make sure your issue includes the following:
 * A code snippet of how you are using sidekiq-process-health-check
 * Version of Ruby
 * Version of Rails
+* Version of Sidekiq
 * Version of sidekiq-process-health-check
 
 Questions are welcome, but please be mindful and keep chatter to a minimum.
